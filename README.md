@@ -4,7 +4,7 @@
 
 Welcome to BG3Chat! This educational project is designed to help fans of the game find the information they need quickly and easily. It's a simple tool, but one that I hope you'll find useful.
 
-https://github.com/SimonB97/BG3Chat/assets/102378134/5940ad30-72ed-47e3-9a3a-3f9ea1eb0697
+https://github.com/simonbenedict/BG3Chat/assets/102378134/5940ad30-72ed-47e3-9a3a-3f9ea1eb0697
 
 ## 🤔 What is this?
 
